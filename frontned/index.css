@@ -20,10 +20,8 @@
     border-radius: 25px;
     overflow: hidden;
     text-align: center;
-     padding-bottom: 15px;
-     margin-left:auto;
-     margin-right:auto;
-     margin-top: 200px;
+    padding-bottom: 15px;
+    
 }
 
 #card img {
@@ -55,4 +53,19 @@ button {
 
 button:hover {
     background-color: gray;
+}
+#navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    background-color: burlywood;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+#navbar a{
+    padding:10px;
+    text-decoration: none;
+
 }
